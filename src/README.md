@@ -69,6 +69,11 @@ features:
 | 配音与音效 | [ElevenLabs](/tools/media/#elevenlabs) | 角色语音、声音设计、环境声、Foley、循环音效和音乐草案 |
 | 视频生成 | [Seedance 2.0](/tools/media/#seedance-20) | 文本、图像、视频、音频多模态参考，复杂运动、镜头和原生音画生成 |
 
+## 近期收录
+
+- **[Slack-moji](/tools/assets/#slack-moji)**：仅 47M 参数的轻量扩散模型，可在浏览器中生成像素艺术风格的表情图标，适合快速制作聊天表情与游戏 UI 图标候选。
+- **[Sculta](/tools/assets/#sculta)**：面向 AI Agent 的纯 Rust 3D 建模引擎，可通过 CLI、WASM 或 MCP 完成声明式建模、布尔运算、预览和模型导出。
+
 ::: tip 更新状态
 主推荐最后核验于 **2026-08-02**。AI 工具变化很快，本站优先链接官方模型页、文档和更新日志；价格、授权范围与可用地区请在实际使用前再次确认。
 :::

@@ -47,6 +47,26 @@ AI 输出的“game-ready”不代表可不经处理直接发布。必须检查�
 - [Meshy 6 Image to 3D](https://docs.meshy.ai/en/webapp/image-to-3d)
 - [API 更新日志](https://docs.meshy.ai/en/api/changelog)
 
+## Slack-moji
+
+**推荐等级：像素表情生成观察** · 最后核验：2026-12-19
+
+[Slack-moji](https://huggingface.co/spaces/cfahlgren1/slack-moji) 使用仅 47M 参数的小型扩散模型，可以直接在浏览器中生成像素艺术风格的表情图标。它适合快速制作 Slack、Discord 等聊天表情，也可以用于游戏 UI 图标和像素风资产的草案探索。
+
+用于游戏 UI 前，需要按目标尺寸检查像素网格、透明通道、辨识度与整套图标的风格一致性。
+
+- [Hugging Face 在线体验](https://huggingface.co/spaces/cfahlgren1/slack-moji)
+
+## Sculta
+
+**推荐等级：Agent 驱动 3D 建模备选** · 最后核验：2026-12-19
+
+[Sculta](https://github.com/wrong-nebula/sculta) 是面向 AI Agent 的纯 Rust 无界面 3D 多面体建模引擎，提供 CLI、WASM 和 MCP Server。Agent 可以通过声明式 `Sculta-Pipe` 指令串联基础体、倒角、抽壳与布尔运算，并使用语义化边和面选择器，减少对脆弱顶点索引的依赖。
+
+它支持事务快照、零 GPU 预览渲染以及 GLB、OBJ、STL、STEP 等格式导出，适合结构明确的道具、机械零件、原型模型和 CAD 风格资产。进入游戏引擎前仍需检查网格、尺寸、材质、碰撞体和导入效果。
+
+- [GitHub 仓库与接入文档](https://github.com/wrong-nebula/sculta)
+
 ## 值得保留的备选
 
 - **Hunyuan3D 2.1**：需要本地部署、开源权重或自建管线时重点评估；适合有显卡与技术维护能力的团队。[官方仓库](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
